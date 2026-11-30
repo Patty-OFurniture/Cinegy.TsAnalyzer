@@ -281,7 +281,7 @@ public class AnalysisService : IHost, IHostedService
         }
 
         _pendingExit = true;
-        Thread.Sleep(250);
+        Thread.Sleep(1000);
 
         stream.Dispose();
 
